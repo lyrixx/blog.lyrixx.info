@@ -1,8 +1,20 @@
 ---
 title: Projects
-description: 'The open source projects I maintain: gitlib, consul-php-sdk and a few demos mostly on my own, and Castor, docker-starter, Symfony and Symfony AI with a team.'
+description: 'The open source projects I maintain: Nativella, php-wasm-builder, gitlib, consul-php-sdk and a few demos mostly on my own, and Castor, docker-starter, Symfony and Symfony AI with a team.'
 layout: cards
 groups:
+  - title: Homegrown
+    cards:
+      - image: nativella.png
+        title: Nativella
+        url: https://nativella.dev/
+      - image: php-wasm-builder.png
+        title: php-wasm-builder
+        url: https://lyrixx.github.io/php-wasm-builder/
+      - image: private-stuff.png
+        title: private-stuff
+        url: https://lyrixx.github.io/private-stuff/
+
   - title: Demo
     cards:
       - image: workflow-demo.png
@@ -14,18 +26,6 @@ groups:
       - image: observability-demo.png
         title: Symfony observability demo
         url: https://github.com/lyrixx/symfony-observability-demo
-
-  # - title: Homegrown
-  #   cards:
-  #     - image: nativella.png
-  #       title: Nativella
-  #       url: https://lyrixx.github.io/nativella/
-  #     - image: php-wasm-builder.png
-  #       title: php-wasm-builder
-  #       url: https://lyrixx.github.io/php-wasm-builder/
-  #     - image: private-stuff.png
-  #       title: private-stuff
-  #       url: https://lyrixx.github.io/private-stuff/
 
   - title: Adopted
     cards:
@@ -41,9 +41,6 @@ groups:
 
   - title: Crazy stuff
     cards:
-      - image: private-stuff.png
-        title: private-stuff
-        url: https://lyrixx.github.io/private-stuff/
       - image: emoji-converter.png
         title: Emoji Converter
         url: https://jolicode.github.io/emoji-converter/
