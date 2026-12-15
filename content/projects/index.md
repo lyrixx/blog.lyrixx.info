@@ -56,7 +56,7 @@ groups:
 
   - title: With a team
     cards:
-      - image: symfony.png
+      - image: symfony.jpg
         title: Symfony
         url: https://symfony.com/
       - image: symfony-ai.png
