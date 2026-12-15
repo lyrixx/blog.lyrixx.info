@@ -1,6 +1,6 @@
 ---
 title: Projects
-description: 'The open source projects I maintain: Nativella, php-wasm-builder, gitlib, consul-php-sdk and a few demos mostly on my own, and Castor, docker-starter, Symfony and Symfony AI with a team.'
+description: 'The open source projects I maintain: Nativella, PHP Wasm Builder, Gitlib, Consul PHP SDK and a few demos mostly on my own, and Castor, Docker Starter, Symfony and Symfony AI with a team.'
 layout: cards
 groups:
   - title: Homegrown
@@ -9,37 +9,37 @@ groups:
         title: Nativella
         url: https://nativella.dev/
       - image: php-wasm-builder.png
-        title: php-wasm-builder
+        title: PHP Wasm Builder
         url: https://lyrixx.github.io/php-wasm-builder/
       - image: private-stuff.png
-        title: private-stuff
+        title: Private Stuff
         url: https://lyrixx.github.io/private-stuff/
 
   - title: Demo
     cards:
       - image: workflow-demo.png
-        title: Symfony Workflow demo
+        title: Symfony Workflow Demo
         url: https://demo-symfony-workflow.cleverapps.io/
       - image: async-demo.png
-        title: Async demo with Messenger and Mercure
+        title: Async Demo with Messenger and Mercure
         url: https://github.com/lyrixx/async-messenger-mercure
       - image: observability-demo.png
-        title: Symfony observability demo
+        title: Symfony Observability Demo
         url: https://github.com/lyrixx/symfony-observability-demo
 
   - title: Adopted
     cards:
       - image: gitlib.png
-        title: gitlib
+        title: Gitlib
         url: https://github.com/gitonomy/gitlib
       - image: metrics.png
-        title: beberlei/metrics
+        title: Metrics
         url: https://github.com/beberlei/metrics
       - image: consul-php-sdk.png
-        title: consul-php-sdk
+        title: Consul PHP SDK
         url: https://github.com/FriendsOfPHP/consul-php-sdk
 
-  - title: Crazy stuff
+  - title: Crazy Stuff
     cards:
       - image: emoji-converter.png
         title: Emoji Converter
@@ -48,10 +48,10 @@ groups:
         title: De gauche ou de droite ?
         url: https://lyrixx.github.io/gauche-ou-droite/
       - image: composer-diff.png
-        title: composer-diff
+        title: Composer Diff
         url: https://lyrixx.github.io/composer-diff/
 
-  - title: With a team
+  - title: With a Team
     cards:
       - image: symfony.jpg
         title: Symfony
@@ -63,6 +63,6 @@ groups:
         title: Castor
         url: https://castor.jolicode.com/
       - image: docker-starter.png
-        title: docker-starter
+        title: Docker Starter
         url: https://github.com/jolicode/docker-starter
 ---
