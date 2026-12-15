@@ -7,7 +7,7 @@ latin: 'Elephas fenestratus'
 style: algae
 ---
 
-Nativella runs your PHP web application as a desktop app. Your Symfony, Laravel or plain PHP project opens in a native window, with menus, dialogs, notifications and a tray icon. The same project also builds into an Android or an iOS app, experimentally. **PHP runs inside the app itself**, so there is no web server, and no port to open. And there is no Electron either.
+[Nativella](https://nativella.dev/) runs your PHP web application as a desktop app. Your Symfony, Laravel or plain PHP project opens in a native window, with menus, dialogs, notifications and a tray icon. The same project also builds into an Android or an iOS app, experimentally. **PHP runs inside the app itself**, so there is no web server, and no port to open. And there is no Electron either.
 
 ![The Notes demo in a window on Ubuntu, titled after the open note, with its File, Edit, View, Window and Help menus. The list of notes is on the left, and the note Launch checklist, written in Markdown, is on the right, with its Edit, Copy, Export… and Delete buttons](notes.jpg)
 
